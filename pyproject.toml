@@ -32,7 +32,6 @@ lint = [
     "ruff>=0.14.5",
 ]
 doc = [
-    "furo>=2025.9.25; python_version >= '3.11'",
     "myst-parser>=4.0.1; python_version >= '3.11'",
     "sphinx>=8.2.3; python_version >= '3.11'",
     "sphinx-autobuild>=2025.8.25; python_version >= '3.11'",
@@ -54,7 +53,6 @@ dev = [
     "ruff>=0.14.5",
 
     # doc dependencies
-    "furo>=2025.9.25; python_version >= '3.11'",
     "myst-parser>=4.0.1; python_version >= '3.11'",
     "sphinx>=8.2.3; python_version >= '3.11'",
     "sphinx-autobuild>=2025.8.25; python_version >= '3.11'",
